@@ -1,5 +1,5 @@
 baseURL = "https://blog.geckour.com/"
-languageCode = "ja-jp"
+locale = "ja-jp"
 title = "網戸の裏"
 theme = "hugo-theme-cactus-plus"
 hasCJKLanguage = true
@@ -21,7 +21,7 @@ enableGitInfo = true
   iconFont = "font-awesome"
   socialIconStyle = "circle"
 
-[social]
+[params.social]
   twitter = "https://twitter.com/geckour"
   github = "https://github.com/geckour"
 
