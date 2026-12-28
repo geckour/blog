@@ -21,7 +21,7 @@ enableGitInfo = true
   iconFont = "font-awesome"
   socialIconStyle = "circle"
 
-[social]
+[params.social]
   twitter = "https://twitter.com/geckour"
   github = "https://github.com/geckour"
 
