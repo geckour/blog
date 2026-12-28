@@ -11,4 +11,4 @@
   <meta property="og:url"         content="{{ .Site.BaseURL }}">
   <meta property="og:image"       content="{{ .Site.BaseURL }}/images/avatar.png">
 {{ end }}
-<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
+<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 80 "" }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">

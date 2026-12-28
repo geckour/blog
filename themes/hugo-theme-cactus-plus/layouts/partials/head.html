@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html {{ with .Site.LanguageCode }}lang="{{ . }}" {{ end }}>
+<html {{ with .Site.Language.Locale }}lang="{{ . }}" {{ end }}>
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
@@ -30,7 +30,7 @@
     
     {{ if .Site.Params.enableRSS }}
     <link
-      href="{{ .Site.RSSLink }}"
+      href="{{ with .Site.Home.OutputFormats.Get "rss" }}{{ .Permalink }}{{ end }}"
       rel="alternate"
       type="application/rss+xml"
       title="{{ .Site.Title }}"
