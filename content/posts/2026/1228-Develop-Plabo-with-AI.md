@@ -2,6 +2,7 @@
 title: "AI と一緒に KMP/CMP を採用した 3D ゲームを開発したお話"
 date: 2026-12-28T20:00:00+09:00
 draft: false
+toc: true
 tags: [ Kotlin,AI,KMP,CMP,GAME ]
 ---
 
